@@ -1,54 +1,71 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   margin: 0;
   padding: 0;
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
 }
 
 .container {
   background-color: white;
-  padding: 20px;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-  width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 450px;
   max-width: 90%;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 h1 {
   text-align: center;
   color: #333;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
+  font-weight: 600;
 }
 
 .input-section {
   display: flex;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
 }
 
 #task {
   flex: 1;
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 4px 0 0 4px;
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px 0 0 25px;
   font-size: 16px;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+#task:focus {
+  outline: none;
+  border-color: #667eea;
 }
 
 button {
-  padding: 10px 15px;
-  background-color: #4caf50;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   color: white;
   border: none;
-  border-radius: 0 4px 4px 0;
+  border-radius: 0 25px 25px 0;
   cursor: pointer;
   font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
 }
 
 button:hover {
-  background-color: #45a049;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
 }
 
 .tasklist-sec ul {
@@ -60,58 +77,72 @@ button:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px;
-  border-bottom: 1px solid #eee;
+  padding: 15px;
+  border-bottom: 1px solid #f0f0f0;
   background-color: #fafafa;
-  margin-bottom: 5px;
-  border-radius: 4px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.tasklist-sec li:hover {
+  background-color: #f5f5f5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .tasklist-sec li span {
   flex: 1;
+  font-weight: 400;
 }
 
 .tasklist-sec li .buttons {
   display: flex;
-  gap: 5px;
+  gap: 8px;
 }
 
 .tasklist-sec li button {
-  border-radius: 4px;
-  padding: 5px 10px;
+  border-radius: 20px;
+  padding: 8px 12px;
   font-size: 14px;
   cursor: pointer;
   border: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
 }
 
 .tasklist-sec li .edit-btn {
-  background-color: #2196f3;
+  background: linear-gradient(135deg, #2196f3 0%, #1976d2 100%);
   color: white;
 }
 
 .tasklist-sec li .edit-btn:hover {
-  background-color: #1976d2;
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(33, 150, 243, 0.3);
 }
 
 .tasklist-sec li .complete-btn {
-  background-color: #4caf50;
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
   color: white;
 }
 
 .tasklist-sec li .complete-btn:hover {
-  background-color: #45a049;
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(76, 175, 80, 0.3);
 }
 
 .tasklist-sec li .delete-btn {
-  background-color: #f44336;
+  background: linear-gradient(135deg, #f44336 0%, #d32f2f 100%);
   color: white;
 }
 
 .tasklist-sec li .delete-btn:hover {
-  background-color: #d32f2f;
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(244, 67, 54, 0.3);
 }
 
 .tasklist-sec li.completed span {
   text-decoration: line-through;
   color: #888;
+  font-style: italic;
 }
